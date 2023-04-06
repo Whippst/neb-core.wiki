@@ -1,3 +1,3 @@
 Welcome to the neb-core wiki!
 
-[reference guide](./docs/neb_core.md)
+[reference guide](./docs/nebula_core.md)
